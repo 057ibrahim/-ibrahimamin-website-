@@ -4,35 +4,34 @@ A static personal portfolio for Ibrahim Amin, built with HTML, CSS and vanilla J
 
 ## Preview locally on Windows
 
-1. Extract the ZIP file.
+1. Extract this ZIP.
 2. Open `index.html` in Chrome, Edge or Firefox.
-3. For a local web-server preview, open PowerShell in this folder and run:
-
-   ```powershell
-   py -m http.server 8000
-   ```
-
+3. For a local web-server preview, open PowerShell in this folder and run `py -m http.server 8000`.
 4. Visit `http://localhost:8000`.
 
-## Publish free with GitHub Pages
+## Publish/update with GitHub Pages
 
-1. Create a **public** GitHub repository named `ibrahimamin-website` under `057ibrahim`.
-2. Upload the contents of this folder to the repository root. Make sure `index.html` is at the root level.
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/(root)`, then save.
-5. Wait for GitHub Pages to publish. The expected address is:
+Current free address: `https://057ibrahim.github.io/-ibrahimamin-website-/`
 
-   `https://057ibrahim.github.io/ibrahimamin-website/`
+1. Open repository `057ibrahim/-ibrahimamin-website-`.
+2. Open the `ibrahimamin-website` folder in this ZIP.
+3. Upload the *contents* of that folder directly to the repository root, not the enclosing folder.
+4. Wait for the GitHub Pages workflow to finish successfully.
 
-A custom domain is not required. You can connect `ibrahimamin.dev` later if you purchase it.
+## SEO files included
 
-## Before sharing publicly
+- `index.html`: descriptive title and meta description, correct canonical URL, Google Search Console verification tag, social metadata and Person/ProfilePage structured data.
+- `robots.txt`: allows crawling and points to the sitemap.
+- `sitemap.xml`: lists the canonical homepage.
 
-- Review project descriptions and statuses against the latest source code, hardware and test results.
-- Add screenshots, PCB renders, diagrams, demo videos and public source-code links when available.
-- Do not claim broad vehicle, adapter or diagnostic coverage without validation.
-- Do not publish private designs, credentials, API keys, customer information or confidential files.
+## Google Search Console
+
+After deployment, inspect the homepage URL in Search Console, run a live test, request indexing, and submit `sitemap.xml` in the Sitemaps report. A sitemap and indexing request help Google discover the page but do not guarantee indexing or a particular ranking.
 
 ## Contact form
 
 The contact form prepares an email using the visitor's email application. It does not send messages directly or store them on a server.
+
+## Before sharing publicly
+
+Keep project descriptions accurate; add genuine screenshots, demos and public source-code links as projects mature. Do not publish credentials, API keys, customer information or confidential files.
