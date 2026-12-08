@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://057ibrahim.github.io/-ibrahimamin-website-/sitemap.xml
+Sitemap: https://057ibrahim.github.io/sitemap.xml
