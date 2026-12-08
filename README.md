@@ -35,3 +35,10 @@ The contact form prepares an email using the visitor's email application. It doe
 ## Before sharing publicly
 
 Keep project descriptions accurate; add genuine screenshots, demos and public source-code links as projects mature. Do not publish credentials, API keys, customer information or confidential files.
+
+
+## Search identity update (December 2026)
+
+The homepage identifies the site owner as Ibrahim Amin and includes the public aliases `ibrahim057` and `Ibrahim Amin057`, plus the GitHub handle `057ibrahim`. The structured data uses the real name as `name` and the aliases as `alternateName`, consistent with Google's ProfilePage guidance.
+
+These terms are included naturally in visible page copy and metadata. They do not guarantee rankings. Keep public profile names and links consistent across GitHub and LinkedIn, and add genuine project case studies as they become available.
